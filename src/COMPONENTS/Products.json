@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Rose Bouquet",
+    "price": 2500,
+    "description": "A beautiful bouquet of fresh red roses.",
+    "status": "available",
+    "category": "Bouquet"
+  },
+  {
+    "id": 2,
+    "name": "Tulip Arrangement",
+    "price": 3200,
+    "description": "Elegant tulip arrangement in a glass vase.",
+    "status": "available",
+    "category": "Arrangement"
+  },
+  {
+    "id": 3,
+    "name": "Orchid Plant",
+    "price": 5000,
+    "description": "Potted orchid plant, perfect for gifts.",
+    "status": "outofstock",
+    "category": "Plant"
+  },
+  {
+    "id": 4,
+    "name": "Wedding Special",
+    "price": 12000,
+    "description": "Custom bridal bouquet with seasonal flowers.",
+    "status": "available",
+    "category": "Special"
+  }
+]

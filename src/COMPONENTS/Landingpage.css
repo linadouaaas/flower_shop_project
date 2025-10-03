@@ -1,0 +1,183 @@
+@font-face {
+  font-family: "MyCustomFont";
+  src: url("../assets/Peristiwa.otf") format("opentype");
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html ,body {
+  margin: 0;
+   padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f8f8;
+  color: #333;
+ box-sizing: border-box;
+ overflow-x: hidden;
+}
+
+.topbar{
+    position:relative;
+  padding: 0px 0px;
+}
+.navbar h2{
+   font-family:  "MyCustomFont";
+   color: #802222;
+}
+.navbar {
+  width: 100%;
+  margin: 0; 
+  padding-top: 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10px ;
+  background-color: #be7276;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  position: relative;  
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  height: 60px;
+  
+}
+.herosection {
+
+min-height: 100vh;       
+padding: 60px 0 0 0;
+position: relative;
+
+text-align: center;
+color: #e3a5a8;
+width: 100%;
+ 
+display: flex;
+flex-direction: column;
+justify-content: center; 
+align-items: center;    
+background: url("https://i.pinimg.com/1200x/0e/f9/58/0ef9581c9c09160fc88f58078e6edd17.jpg") center/cover no-repeat;
+
+}
+
+.navlinks {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.navlinks a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: color 0.2s ease-in-out;
+}
+
+.navlinks a:hover {
+  color: #874d50;
+}
+
+.cart-icon i {
+  font-size: 1.2rem;
+}
+
+
+
+
+.herosection h1 {
+  font-size: 2.5rem;
+  margin-bottom: 15px;
+   font-family:  "MyCustomFont";
+   color: #e3a5a8;
+}
+
+.herosection p {
+  font-size: 1.2rem;
+  margin-bottom: 25px;
+}
+
+.herosection button {
+  background-color: #be7276;
+  border: none;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.herosection button:hover {
+  background-color: #7e3f42;
+}
+.our-best-seller h2{
+    font-family:  "MyCustomFont";
+    font-size: 60px;
+    color: #802222;
+    background-color: #e3a9ac;}
+
+.plants {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 20px;
+  background-color: #e3a9ac;
+}
+
+.card-plants {
+  background: #e2c7c8;
+  border-radius: 8px;
+  padding: 15px;
+  width: 220px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.card-plants:hover {
+  transform: translateY(-5px);
+}
+
+.card-plants img {
+  border-radius: 6px;
+  margin-bottom: 10px;
+}
+
+
+.THELASTSECTION {
+  background-color: #7e3f42;
+  color: #fff; 
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.THELASTSECTION h2 {
+  font-family: "MyCustomFont";
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.THELASTSECTION p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.contactbtn {
+  background-color:#292626;
+  border: none;
+  color: #802222;
+  padding: 12px 24px;
+  font-size: 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease-in-out;
+}
+
+.contactbtn:hover {
+  background-color: #fff;
+  color: #7e3f42;
+}
